@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "14.4.0"
+  version: "14.5.0"
 
 package:
   name: newrelic
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/n/newrelic/newrelic-${{ version }}.tar.gz
-  sha256: e3bb361bd938350974d4efb872d6a911dee7180cf076171b9a75397040dbcca3
+  sha256: 476ad63dc43819e81ebd414379d7e103ef3a3598797a17b4f3c89bbada73f07f
 
 build:
   number: 0
